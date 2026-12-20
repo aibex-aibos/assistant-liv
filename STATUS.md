@@ -6,7 +6,7 @@ Umsetzungsplan aus Memo 12 im Konzeptprojekt `MAL-Liv-Unsere-Künstlerin`, freig
 |---|---|---|---|
 | U1 | Paket-Repo anlegen | ☑ | `manifest.yaml`, `LICENSE`, `NOTICE`; `/@Package/` in der `.gitignore` des Konzeptprojekts |
 | U2 | `STATUS.md` | ☑ | diese Datei |
-| U3 | `assistants/liv/ASSISTANT.md` | ☐ | |
+| U3 | `assistants/liv/ASSISTANT.md` | ☑ | Frontmatter und Rollentext nach Spec 01, *Assistent* |
 | U4 | `logo/logo.png` und `README.md` | ☐ | |
 | U5 | Prüfen mit `anja-pruefen` | ☐ | |
 | U6 | Release-Kandidat und Kurzprobe | ☐ | |
