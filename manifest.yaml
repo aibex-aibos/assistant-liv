@@ -1,0 +1,11 @@
+name: assistant-liv
+version: 0.1.0
+type: assistant
+description: Assistentin Liv, unsere Künstlerin, komponiert künftig Musik im Stil vorgegebener Samples
+requires:
+  aibos: ">=0.8,<1.0"
+depends:
+  skill-ticket: "~=0.2.0"
+contents:
+  assistants: [liv]
+license: Apache-2.0
