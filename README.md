@@ -1,6 +1,6 @@
 # assistant-liv
 
-**Liv – Unsere Künstlerin** ist eine Musik-Assistentin für AIbex AIBOS. In Version 0.1 hat sie ihre Identität: einen eigenen Prefix („👩🏼‍🎤 “), ein Logo für das AIBOS-Studio und eine Vorstellung als Komponistin. Komponieren kann sie in dieser Version noch nicht.
+**Liv – Unsere Künstlerin** ist eine Musik-Assistentin für AIbex AIBOS. In Version 0.1 hat sie ihre Identität: einen eigenen Prefix („💃 “), ein Logo für das AIBOS-Studio und eine Vorstellung als Komponistin. Komponieren kann sie in dieser Version noch nicht.
 
 ## Voraussetzung
 
