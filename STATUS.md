@@ -1,0 +1,12 @@
+# Stand — assistant-liv 0.1.0
+
+Umsetzungsplan aus Memo 12 im Konzeptprojekt `MAL-Liv-Unsere-Künstlerin`, freigegeben am 2026-12-20.
+
+| # | Schritt | Stand | Ergebnis |
+|---|---|---|---|
+| U1 | Paket-Repo anlegen | ☑ | `manifest.yaml`, `LICENSE`, `NOTICE`; `/@Package/` in der `.gitignore` des Konzeptprojekts |
+| U2 | `STATUS.md` | ☑ | diese Datei |
+| U3 | `assistants/liv/ASSISTANT.md` | ☐ | |
+| U4 | `logo/logo.png` und `README.md` | ☐ | |
+| U5 | Prüfen mit `anja-pruefen` | ☐ | |
+| U6 | Release-Kandidat und Kurzprobe | ☐ | |
